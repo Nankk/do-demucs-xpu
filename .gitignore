@@ -1,0 +1,16 @@
+separated/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
