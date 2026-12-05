@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# ./demucs-xpu : システムのoneAPIを巻き込まずに実行する
+exec env -u LD_LIBRARY_PATH uv run demucs --device xpu "$@"
